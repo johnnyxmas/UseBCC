@@ -10,14 +10,14 @@
   },
   "devDependencies": {
     "@sveltejs/adapter-static": "^3.0.9",
-    "@sveltejs/kit": "^2.49.5",
+    "@sveltejs/kit": "^3.5.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.0",
     "autoprefixer": "^10.4.21",
     "cssnano": "^7.1.0",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.34",
     "svelte": "^5.56.8",
     "terser": "^5.43.1",
-    "vite": "^8.2.1"
+    "vite": "^8.4.1"
   },
   "dependencies": {
     "lucide-svelte": "^1.0.1"
