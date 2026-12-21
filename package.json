@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@sveltejs/adapter-static": "^3.0.9",
+    "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^2.49.5",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "autoprefixer": "^10.7.1",
