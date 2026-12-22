@@ -1,3 +1,4 @@
+import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 import autoprefixer from 'autoprefixer';
@@ -5,7 +6,20 @@ import cssnano from 'cssnano';
 
 export default defineConfig({
 	plugins: [
-		sveltekit()
+		sveltekit({
+			adapter: adapter({
+				// GitHub Pages configuration
+				pages: 'build',
+				assets: 'build',
+				fallback: '404.html',
+				precompress: false,
+				strict: true
+			}),
+			paths: {
+				// No base path needed when using custom domain
+				base: ''
+			}
+		})
 	],
 	build: {
 		target: 'es2020',
@@ -41,7 +55,6 @@ export default defineConfig({
 		include: ['lucide-svelte']
 	},
 	css: {
-		devSourcemap: false,
 		postcss: {
 			plugins: [
 				autoprefixer(),
