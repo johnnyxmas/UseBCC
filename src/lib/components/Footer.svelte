@@ -1,6 +1,5 @@
 <script>
 	import { Shield, ExternalLink, Heart } from 'lucide-svelte';
-	import { base } from '$app/paths';
 </script>
 
 <footer class="footer">

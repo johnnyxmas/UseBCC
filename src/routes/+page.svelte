@@ -1,13 +1,13 @@
 <script>
 	import { onMount } from 'svelte';
-	import Hero from '$lib/components/Hero.svelte';
-	import ProblemSection from '$lib/components/ProblemSection.svelte';
-	import SolutionSection from '$lib/components/SolutionSection.svelte';
-	import ComparisonComponent from '$lib/components/ComparisonComponent.svelte';
-	import UsageGuide from '$lib/components/UsageGuide.svelte';
-	import FAQ from '$lib/components/FAQ.svelte';
-	import CallToAction from '$lib/components/CallToAction.svelte';
-	import Footer from '$lib/components/Footer.svelte';
+	import Hero from '#lib/components/Hero.svelte';
+	import ProblemSection from '#lib/components/ProblemSection.svelte';
+	import SolutionSection from '#lib/components/SolutionSection.svelte';
+	import ComparisonComponent from '#lib/components/ComparisonComponent.svelte';
+	import UsageGuide from '#lib/components/UsageGuide.svelte';
+	import FAQ from '#lib/components/FAQ.svelte';
+	import CallToAction from '#lib/components/CallToAction.svelte';
+	import Footer from '#lib/components/Footer.svelte';
 
 	onMount(() => {
 		const observerOptions = {
